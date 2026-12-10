@@ -16,16 +16,19 @@ async function procura() {
                 const status = show.show.status;
                 const notas = show.show.rating.average;
                 const imagem = show.show.image.medium;
+                const link = show.show.url
 
                 itemCatalog.innerHTML += `
                 <div class="resultadobusca col-3">
-                    <img src="${imagem}" alt="Cartaz de ${nome}">
+                    <a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${imagem}" alt="Cartaz de ${nome}"></a>
                     <p>Nome: ${nome}</p>
                     <p>Generos: ${generos}</p>
                     <p>Status: ${status}</p>
                     <p>Notas: ${notas}</p>
                 </div>
                 `
+
+                document.getElementById('inputBusca').value=""
             });
         }
     })
