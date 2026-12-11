@@ -19,14 +19,20 @@ async function procura() {
                 const link = show.show.url
 
                 itemCatalog.innerHTML += `
-                <div class="resultadobusca col-3">
-                    <a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${imagem}" alt="Cartaz de ${nome}"></a>
-                    <p>Nome: ${nome}</p>
-                    <p>Generos: ${generos}</p>
-                    <p>Status: ${status}</p>
-                    <p>Notas: ${notas}</p>
-                </div>
-                `
+                    <div class="resultadobusca col-2 mb-4">
+                        <div class="card bg-dark text-white border-secondary shadow">
+                            <a href="${link}" target="_blank" rel="noopener noreferrer">
+                                <img src="${imagem}" class="card-img-top" alt="Cartaz de ${nome}">
+                            </a>
+                            <div class="card-body p-2">
+                                <p class="mb-1"><strong>Nome:</strong> ${nome}</p>
+                                <p class="mb-1"><strong>Gêneros:</strong> ${generos}</p>
+                                <p class="mb-1"><strong>Status:</strong> ${status}</p>
+                                <p class="mb-0"><strong>Notas:</strong> ${notas ?? 'Sem nota'}</p>
+                            </div>
+                        </div>
+                    </div>
+                    `
 
                 document.getElementById('inputBusca').value=""
             });
