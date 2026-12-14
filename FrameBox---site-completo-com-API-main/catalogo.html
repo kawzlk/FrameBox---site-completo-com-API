@@ -39,14 +39,14 @@
                 <h1>Catálogo</h1>
                 <p>Pesquise series e explore capas, notas e sinopses</p>
             </div>
-            <form id="formBusca" class="row g-2 mb-4">
+            <div id="formBusca" class="row g-2 mb-4">
                 <div class="col-12 col-md-9">
-                    <input type="search" id="inputBusca" class="form-control" placeholder="Digite o nome de uma série (ex: The Mentalist, Breaking Bad)...">
+                    <input type="search" id="inputBusca" onkeydown="if (event.key === 'Enter') procura()" class="form-control" placeholder="Digite o nome de uma série (ex: The Mentalist, Breaking Bad)...">
                 </div>
                 <div class="col-12 col-md-3 d-grid">
                     <button onclick="procura()" type="button" class="btn">Buscar</button>
                 </div>
-            </form>
+            </div>
             <div id="catalogoGrid" class="row g-4"></div>
         </div>
     </main>
