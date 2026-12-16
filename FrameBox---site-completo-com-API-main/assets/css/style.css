@@ -265,6 +265,12 @@ footer a:hover {
   .catalogo-titulo {
     font-size: 0.86rem;
   }
+
+  #menuInteriro{
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-end;
+  }
 }
 @media screen and (max-width: 575px) {
   .catalogo-capa-box {
